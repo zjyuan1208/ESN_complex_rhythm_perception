@@ -1,0 +1,34 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments and local tooling
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Generated figures, logs, and experiment outputs
+figure/
+figure_*/
+!figure_complex_rhythm/
+!figure_complex_rhythm/*.py
+results*/
+complex_pattern_saved_results/
+checkpoint/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.mat
+*.csv
+*.txt
+*.zip
+
+# Model artifacts. Track large checkpoints with Git LFS explicitly when needed.
+*.pt
+*.pth
+
+# Keep source and package files visible even under broad output patterns.
+!echotorch/nn/sn-article.pdf
