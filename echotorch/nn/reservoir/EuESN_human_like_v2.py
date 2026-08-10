@@ -176,7 +176,7 @@ class EulerMatrixGenerator(nn.Module):
         # self.kp = -0.4 * torch.ones(n).to(device)
         # self.kp = 0.000005 * torch.ones(n).to(device)
         self.kp = kp * torch.ones(n).to(device)
-        self.kp[1:3] = 0.1
+        # self.kp[1:3] = 0.1
 
         self.Nx1 = torch.zeros((n, n))
         self.Nxprime1 = torch.zeros((n, n))
